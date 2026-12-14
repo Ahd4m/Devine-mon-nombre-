@@ -1,0 +1,47 @@
+body {
+    background-color: rgb(237, 187, 249);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 0;
+}
+
+.jeu {
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+}
+
+.bouton-rejouer {
+    background-color: rgb(255, 1, 1);
+    color: #ffffff;
+    font-size: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.bouton-valider {
+    background-color: green;
+    color: #ffffff;
+    font-size: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.champ-nombre {
+    background-color: #b9b6b6;
+    border-radius: 20px;
+    font-size: 80%;
+}
+
+.bouton-valider:hover {
+    background-color: rgb(0, 106, 7);
+}
+
+.bouton-rejouer:hover {
+    background-color: #780101;
+}
