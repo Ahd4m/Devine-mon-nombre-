@@ -38,3 +38,9 @@ boutonRejouer.addEventListener("click", function () {
     champNombre.value = "";
     messageIndice.textContent ="";
 });
+
+champNombre.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        boutonValider.click();
+    }
+});
